@@ -1,0 +1,29 @@
+# Environnement virtuel Python
+env/
+
+# Fichiers compilés Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Credentials — ne jamais committer
+.env
+
+# Données brutes (exports Odoo) — trop volumineux et sensibles
+data_sources/
+
+# Fichiers générés par le pipeline — recréés à chaque run
+output_data/
+
+# Logs
+logs/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/

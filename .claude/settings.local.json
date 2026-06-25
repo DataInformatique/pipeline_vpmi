@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(tree \"c:\\\\Users\\\\XPS\\\\OneDrive - VPMI\\\\Documents\\\\vpmi_pipeline\" -L 2 -Attributes)",
+      "Bash(env\\\\Scripts\\\\pip install *)"
+    ]
+  },
+  "language": "french"
+}

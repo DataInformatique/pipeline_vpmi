@@ -1,0 +1,9 @@
+laboratoire;potentiel;nb_references_cibles;priorite;obligatoire
+Biolane;A;50;1;oui
+Biolane;B;35;1;oui
+Biolane;C;20;2;oui
+Biolane;D;10;3;non
+Bioderma;A;40;1;oui
+Bioderma;B;28;1;oui
+Bioderma;C;15;2;oui
+Bioderma;D;8;3;non
